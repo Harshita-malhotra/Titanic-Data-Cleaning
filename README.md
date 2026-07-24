@@ -1,7 +1,6 @@
-# Titanic Data Cleaning Project
+# Titanic Data Cleaning & Preprocessing
 
-## Overview
-This project demonstrates data cleaning and preprocessing on the Titanic dataset using Python and Pandas.
+A Python project that demonstrates data cleaning and preprocessing techniques on the Titanic dataset using Pandas.
 
 ## Tools Used
 - Python
@@ -10,13 +9,24 @@ This project demonstrates data cleaning and preprocessing on the Titanic dataset
 - Matplotlib
 - Jupyter Notebook
 
-## Steps Performed
-- Data Inspection
-- Data Quality Report
-- Missing Value Handling
-- Duplicate Removal
-- Data Standardization
-- Outlier Detection
-- Data Type Verification
-- Before vs After Summary
-- Export Cleaned Dataset
+## What I Performed
+- Data inspection
+- Data quality assessment
+- Missing value handling
+- Duplicate checking
+- Data standardization
+- Outlier detection (IQR)
+- Data type verification
+- Before vs After summary
+- Exported cleaned dataset
+
+## Files
+- `DataCleaning.ipynb` – Complete notebook
+- `Titanic-Dataset.csv` – Original dataset
+- `Cleaned_Titanic_Dataset.csv` – Cleaned dataset
+
+## Future Scope
+- Exploratory Data Analysis (EDA)
+- SQL analysis
+- Power BI dashboard
+- Machine Learning
